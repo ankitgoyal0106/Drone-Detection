@@ -25,6 +25,6 @@ The false-box rates are averages across sequences with absent frames. Both track
 
 ## Run the notebook
 
-1. Open [Anti_UAV_Visual_Tracking_System.ipynb](Anti_UAV_Visual_Tracking_System.ipynb) in Google Colab. A GPU runtime is recommended for fine-tuning.
-2. Select **Runtime → Run all**. The notebook installs additional dependencies, downloads the DUT Anti-UAV dataset, fine-tunes the detector, and runs the tracking evaluation.
-3. Review the detection metrics, tracking plots, and rendered video. Change `VIDEO_NAME` in the rendering cell to view another benchmark sequence.
+1. Open Colab notebook in Google Colab. A GPU runtime is recommended for fine-tuning.
+3. Select **Runtime → Run all**. The notebook installs additional dependencies, downloads the DUT Anti-UAV dataset, fine-tunes the detector, and runs the tracking evaluation.
+4. Review the detection metrics, tracking plots, and rendered video. Change `VIDEO_NAME` in the rendering cell to view another benchmark sequence.
