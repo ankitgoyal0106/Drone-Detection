@@ -6,6 +6,10 @@ I built a computer vision pipeline that detects a small drone in recorded video 
 
 **Stack** · Python, PyTorch, Ultralytics YOLO11, OpenCV, FilterPy
 
+## Demo videos 
+
+[Watch the drone detection and tracking demos on Google Drive](https://drive.google.com/drive/folders/1UK3joni_cLnY6AbZGuFZuEMnnSlaIpkj?usp=drive_link)
+
 ## What I built
 
 - Fine-tuned a pretrained YOLO11n detector on DUT Anti-UAV images and measured how input resolution affected detection performance.
